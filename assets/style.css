@@ -1,0 +1,32 @@
+:root {
+    box-sizing: border-box;
+}
+
+*,
+::after,
+::before {
+    box-sizing: inherit;
+}
+
+.my_table {
+    width: 100%;
+    color: darkblue;
+    font-size: 1em;
+}
+
+.my_table,
+.my_table tr,
+.my_table td,
+.my_table th {
+    border: 1px solid lightgray;
+    padding: 0.2em 1em;
+}
+
+.my_table th {
+    text-align: center;
+    background-color: #fafbfc;
+}
+
+.my_table td+td {
+    text-align: end;
+}
